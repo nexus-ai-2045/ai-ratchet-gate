@@ -1,5 +1,7 @@
 # 非公開再構築後の配布確認
 
+> 2026-12-22 から、このリポジトリでは repo-preflight を使っていません。以下は当時の記録です。
+
 現在の `nexus-ai-2045/ai-ratchet-gate`（repo ID `1428387173`）はpublicの再構築先です。配布は GitHub Release `v0.2.0` のwheel（URLとSHA-256で固定）で、方法は [README.md](README.md) を参照してください。移行前v0.1.1のwheelとは中身が別物です。tag・Release作成はそれぞれ人間の承認を経ます。
 
 ## base-guardの廃止
