@@ -57,3 +57,11 @@ jobs:
           python -m build
           python scripts/check_release_artifacts.py --dist-dir dist
           python scripts/smoke_install_artifacts.py --dist-dir dist
+
+  # main の必須チェック名。このワークフローのジョブが全部成功した時だけ成功にする。
+  all-green:
+    if: always()
+    needs: [test]
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ needs.test.result }}" = success
