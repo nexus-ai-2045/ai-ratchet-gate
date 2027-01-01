@@ -24,8 +24,7 @@ Python自身にtest依存があることを先に検査し、別のPython環境�
 落とします。関係するテストが決まらない変更は全部のテストに戻します。PRを出す前とマージ前は、
 引数なしの全部の検証を回します。
 
-5. repo-preflightでsecret候補、個人path、必須文書、差分整合性を検査する。
-6. 汎用判定をlocalで再現する場合は次も実行できる（CIと同じ判定経路）。
+5. 汎用判定をlocalで再現する場合は次も実行できる（CIと同じ判定経路）。
 
 ```bash
 python scripts/enforce_observe_evaluate.py \
@@ -34,7 +33,7 @@ python scripts/enforce_observe_evaluate.py \
 ```
 
 運用接続・人間停止線・hook迂回の正本は[OPERATIONS.md](OPERATIONS.md)。
-7. commit、push、Pull Request、mergeはそれぞれの承認境界を守る。
+6. commit、push、Pull Request、mergeはそれぞれの承認境界を守る。
 
 ## レビュー指摘後の再検証
 

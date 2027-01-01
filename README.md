@@ -257,19 +257,6 @@ baselineの拡大、waiverの追加・延長・scope変更、ruleのenforce昇�
 検証は `scripts/verify.py` へ統一しています。選択したPythonにtest依存がない場合は、別環境へ暗黙に
 フォールバックせず、同じPythonへインストールするためのコマンドを表示して停止します。
 
-## Repo Preflight
-
-pushやPull Requestの前には、共通ツール
-[`repo-preflight`](https://github.com/nexus-ai-2045/repo-preflight)で、secret候補、個人path、
-必須文書、実装・テスト・説明の整合性を検査します。
-
-`.repo-preflight-consistency.json`には、このリポジトリ固有の変更連鎖だけを宣言します。
-検査ロジックはコピーせず、`repo-preflight`を正本として使います。導入直後は`shadow`で
-誤検知を観測し、人間レビュー後に`ratchet`、さらに所見ゼロを確認してから`enforce`へ
-段階的に移行します。
-
-Repo Preflightの成功は、push、merge、公開の承認ではありません。
-
 ## Repository visibility
 
 このrepositoryはpublicです。ソフトウェアにはMIT Licenseを採用しています。再構築先の配布物は
