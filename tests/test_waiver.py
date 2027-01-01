@@ -61,7 +61,7 @@ def _waiver_record(
     finding: Finding,
     *,
     waiver_id: str = "w-1",
-    expires_at: str = "2026-12-31T00:00:00Z",
+    expires_at: str = "2099-12-31T00:00:00Z",
     observation_sha256: str | None = None,
     mutate_binding: bool = False,
 ) -> dict[str, str]:
